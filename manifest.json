@@ -1,10 +1,10 @@
 {
   "ui": {
-    "version": "1.0.1",
-    "url": "https://raw.githubusercontent.com/conormeagher2015-netizen/vector-hud-updates/main/patches/ui-1.0.1.json",
-    "sha256": "cb582d526a5d75e94be9bcd48f47e6d578bd78fe81f1ae875029752eb26667d0",
+    "version": "1.0.2",
+    "url": "https://raw.githubusercontent.com/conormeagher2015-netizen/vector-hud-updates/main/patches/ui-1.0.2.json",
+    "sha256": "8d0a10d22872bc93f42a02a7e98a16e2c87e99d2f6e929cb2cb4ccb7e78270a0",
     "minApp": "1.0.1",
-    "notes": "Initial release"
+    "notes": "Title line flush left"
   },
   "app": {
     "version": "1.0.1",
